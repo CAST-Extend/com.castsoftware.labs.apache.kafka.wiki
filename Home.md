@@ -75,7 +75,7 @@ Follow the process described in [Dataflow SME kit](https://extend.castsoftware.c
 As for any analysis, the following checks must be performed in order to ensure correct results:       
 * Check the logs described below:     
 **SecurityAnalyzer.log**     
-1) Check that the 2 custom blackbox files named **`kafka_input_2.1.0-alpha1`** and **`logging_2.1.0-alpha1`** (version will vary) have been loaded correctly as follow:              
+1) Check that the 2 custom blackbox files named **`kafka_input_2.1.0-alpha1`** and **`kafka_logging_2.1.0-alpha1`** (version will vary) have been loaded correctly as follow:              
 
 2019-12-10 23:33:08,924 [1] INFO  Load blackbox files in active extension folders     
 2019-12-10 23:33:08,925 [1] INFO  Adding blackbox  
@@ -122,8 +122,7 @@ none
 
 ## Version 2.1.0 Release Notes
 * Initial publication, after several private tests
-*  Defines 4 target methods for LogForging (Producer API) and 4 input methods (Consumer API)    
+*  Defines 4 target methods for Log Forging (Producer API) and 4 input methods (Consumer API)    
 
-## Version 2.1.1 Release Notes
-* future release, based on feedback of previous ones
+
 

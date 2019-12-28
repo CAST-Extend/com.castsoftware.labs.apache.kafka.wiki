@@ -116,6 +116,8 @@ none
 - create objects and links in Analysis Service, corresponding to message send and receive.   
 - resolve topic names (for Producer API and Consumer API) to allow Web Service Linker perform a match.    
 - Security Analyzer configuration : methods other than logging task and input should be defined as collection    
+- Add support for Spring for Apache Kafka (KafkaTemplate, ...)     
+- Add support for Spring for Apache Kafka message-driven POJOs with @KafkaListener annotations and interface MessageListener's onMessage()     
 
 
 ## Release Notes

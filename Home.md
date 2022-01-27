@@ -39,14 +39,14 @@ List of supported libraries and classes (partial support) for the last release :
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
 
-This extension is compatible with **all AIP versions from 8.3.3** and above, and will be also in future versions.
+This extension is compatible with **all AIP versions from 8.3.25** and above, and will be also in future versions.
 
 <a name="SupportedDBMS"></a>
 # Supported DBMS servers
 
 This extension is compatible with the following DBMS servers (hosting the Analysis Service):
 
-| CAST AIP release       | CSS2 and CSS3 | Oracle | Microsoft |
+| CAST AIP release       | CSS3 and CSS4 | Oracle | Microsoft |
 | -----------------------|:----:|:------:|:--------: |
 | All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)   |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)    | 
 
@@ -112,12 +112,11 @@ none
 
 <a name="Limitations"></a>
 # Limitations and potential enhancements
-
-- create objects and links in Analysis Service, corresponding to message send and receive.   
-- resolve topic names (for Producer API and Consumer API) to allow Web Service Linker perform a match.    
-- Security Analyzer configuration : methods other than logging task and input should be defined as collection    
+ 
 - Add support for Spring for Apache Kafka (KafkaTemplate, ...)     
-- Add support for Spring for Apache Kafka message-driven POJOs with @KafkaListener annotations and interface MessageListener's onMessage()     
+- Add support for Spring for Apache Kafka message-driven POJOs with @KafkaListener annotations and interface MessageListener's onMessage()  
+- Add support for com.ibm.streamsx.topology.messaging.kafka.KafkaConsumer   
+- Add support for Kafka .NET Client : Confluent.Kafka library, for method consumer.Consume   
 
 
 ## Release Notes
@@ -125,6 +124,9 @@ none
 ## Version 2.1.0 Release Notes
 * Initial publication, after several private tests
 *  Defines 4 target methods for Log Forging (Producer API) and 4 input methods (Consumer API)    
+
+## Version 2.2.0 Release Notes
+* Move to Network.readAPI, in order to align with other queuing middleware (JMS, IBM MQ, MSMQ, ...). This will require AIP 8.3.25 or above.   
 
 
 
